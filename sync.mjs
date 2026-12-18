@@ -3,7 +3,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const USER = process.env.HANDLE || "b1g5urf";
-const OUT = "site/feed.json";
+const OUT = "feed.json";;
 
 let old = { entries: [], characters: [] };
 try { old = JSON.parse(await readFile(OUT, "utf8")); } catch {}
