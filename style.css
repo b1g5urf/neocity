@@ -1,0 +1,136 @@
+/* GOBS — edit the colours here and the whole site follows */
+:root{
+  --blk:#04050b; --mid:#0b1026; --dim:#1a2342; --blue:#5d7390;
+  --sil:#aab3c2; --hi:#dfe5f0;
+}
+*{box-sizing:border-box}
+html{
+  cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Cpolygon fill='%23dfe5f0' stroke='%2304050b' stroke-width='.5' points='1,2 4,4 6,3 8,4 11,2 10,7 8,6 6,9 4,6 2,7'/%3E%3C/svg%3E") 12 12, auto;
+}
+a,button,summary{cursor:inherit}
+body{
+  margin:0; padding:14px; color:var(--sil);
+  font:13px/1.6 Verdana,Tahoma,sans-serif;
+  background-color:var(--blk);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .7 0 0 0 0 .9 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(1.2px 1.2px at 20px 30px,var(--hi),transparent),
+    radial-gradient(1px 1px at 90px 80px,var(--sil),transparent),
+    radial-gradient(1px 1px at 55px 120px,var(--blue),transparent),
+    linear-gradient(var(--blk),var(--mid) 60%,var(--blk));
+  background-size:140px 140px,130px 130px,170px 170px,110px 110px,100% 100%;
+  background-attachment:fixed;
+}
+a{color:var(--hi);text-decoration:underline dotted var(--blue)}
+a:hover{color:#fff;text-shadow:0 0 6px var(--blue)}
+a:focus-visible,button:focus-visible{outline:2px dashed var(--hi);outline-offset:2px}
+::selection{background:var(--blue);color:#fff}
+
+#wrap{max-width:940px;margin:0 auto}
+#top{text-align:center;padding:16px 8px 10px;border-bottom:3px double var(--blue);margin-bottom:12px}
+#top h1{
+  margin:0;font:italic 700 clamp(40px,10vw,76px)/1 Georgia,"Times New Roman",serif;
+  color:var(--hi);letter-spacing:.12em;
+  text-shadow:0 0 14px var(--blue),2px 2px 0 var(--dim);
+}
+#top .sub{margin:6px 0 8px;font:11px "Courier New",monospace;letter-spacing:.2em;color:var(--blue)}
+#cols{display:grid;grid-template-columns:178px 1fr;gap:12px;align-items:start}
+@media(max-width:700px){#cols{grid-template-columns:1fr}}
+
+.panel{
+  position:relative;margin:0 0 14px;padding:14px 14px 12px;
+  background:rgba(4,5,11,.82);
+  border:1px solid var(--sil);
+  outline:1px dotted var(--blue);outline-offset:-5px;
+}
+.panel::before,.panel::after{
+  content:"✦";position:absolute;top:-9px;padding:0 3px;background:var(--blk);color:var(--sil);font-size:13px
+}
+.panel::before{left:8px}.panel::after{right:8px;content:"☾"}
+.panel h2{
+  margin:0 0 8px;font:italic 400 17px Georgia,serif;color:var(--hi);
+  border-bottom:1px dashed var(--blue);letter-spacing:.06em
+}
+.panel h3{margin:10px 0 4px;font:12px "Courier New",monospace;color:var(--hi);letter-spacing:.1em}
+.panel p{margin:0 0 8px}
+.sword{text-align:center;color:var(--blue);margin:8px 0;font:12px "Courier New",monospace;overflow:hidden;white-space:nowrap}
+.sword::before{content:"†━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"}
+.edit{border:1px dashed var(--blue);padding:6px 8px;color:var(--blue);font-size:11px}
+.edit::before{content:"✎ edit me: "}
+
+/* sidebar */
+#side nav a{display:block;padding:1px 4px;text-decoration:none;font:12px "Courier New",monospace}
+#side nav a::before{content:"✧ ";color:var(--blue)}
+#side nav a:hover,#side nav a.here{background:var(--dim);color:#fff}
+#side nav a.here::before{content:"☾ ";color:var(--hi)}
+.stamp{
+  display:inline-block;border:2px double var(--sil);padding:2px 8px;transform:rotate(-6deg);
+  font:bold 11px "Courier New",monospace;color:var(--sil);letter-spacing:.1em;margin:4px 0
+}
+.blinkie{
+  display:inline-block;width:150px;height:20px;margin:2px;text-align:center;
+  font:10px/18px "Courier New",monospace;color:var(--hi);letter-spacing:.1em;
+  background:linear-gradient(var(--dim),var(--mid));border:1px solid var(--sil);
+  animation:bl 1.6s steps(2) infinite
+}
+.blinkie:nth-child(even){animation-delay:.8s}
+@keyframes bl{50%{color:var(--blue);border-color:var(--blue)}}
+.btn{font:11px "Courier New",monospace;background:var(--mid);color:var(--hi);border:1px outset var(--sil);padding:1px 6px}
+.btn:active{border-style:inset}
+#player .now{font:11px "Courier New",monospace;min-height:2.6em;color:var(--hi)}
+
+/* flying bats */
+.bat{
+  position:fixed;left:-30px;width:24px;height:24px;pointer-events:none;z-index:5;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Cpolygon fill='%235d7390' points='1,2 4,4 6,3 8,4 11,2 10,7 8,6 6,9 4,6 2,7'/%3E%3C/svg%3E");
+  animation:fly 26s linear infinite
+}
+@keyframes fly{
+  0%{transform:translate(0,0) scaleY(1)}25%{transform:translate(30vw,-30px) scaleY(.6)}
+  50%{transform:translate(60vw,10px) scaleY(1)}75%{transform:translate(85vw,-20px) scaleY(.6)}
+  100%{transform:translate(110vw,0) scaleY(1)}
+}
+
+/* feed entries */
+.entry{display:flex;gap:10px;padding:8px 0;border-bottom:1px dotted var(--blue)}
+.entry:last-child{border:0}
+.entry .art{flex:none;width:54px;height:78px;object-fit:cover;border:1px solid var(--sil);background:var(--dim)}
+.entry .art.none{display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--blue)}
+.entry .meta{font:10px "Courier New",monospace;color:var(--blue);letter-spacing:.08em}
+.entry .tag{border:1px solid var(--blue);padding:0 4px;margin-right:4px;color:var(--hi)}
+.entry .ttl{font:italic 15px Georgia,serif}
+.entry .rate{color:var(--hi);letter-spacing:.1em}
+.entry .txt{margin:2px 0;color:var(--sil)}
+.empty{color:var(--blue);font-style:italic}
+.cols4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 14px}
+.filters{margin-bottom:8px}
+
+/* page-specific layouts */
+.shrines .grid{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.shrines figure{margin:0;width:150px;padding:6px 6px 8px;background:var(--sil);color:var(--blk);text-align:center;
+  font:italic 12px Georgia,serif;box-shadow:3px 3px 0 var(--dim);transform:rotate(var(--r,0deg))}
+.shrines figure:nth-child(3n+1){--r:-3deg}.shrines figure:nth-child(3n+2){--r:2deg}.shrines figure:nth-child(3n){--r:-1deg}
+.shrines figure img{display:block;width:100%;height:190px;object-fit:cover;margin-bottom:4px;filter:saturate(.7)}
+.shrines figure a{color:var(--blk)}
+.diary .panel{background-image:repeating-linear-gradient(transparent 0 22px,rgba(93,115,144,.35) 22px 23px);
+  line-height:23px;border-left:4px double var(--blue)}
+.diary article h3{font-family:Georgia,serif;font-size:14px}
+.collections .slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:8px}
+.collections .slot{aspect-ratio:1;border:1px dashed var(--blue);display:flex;align-items:center;justify-content:center;
+  color:var(--blue);font-size:11px;text-align:center}
+.bookshelf .shelf{display:flex;align-items:flex-end;gap:3px;border-bottom:8px solid var(--dim);padding:0 6px;min-height:130px}
+.bookshelf .shelf div{width:26px;background:var(--blue);border:1px solid var(--sil);writing-mode:vertical-rl;
+  font:10px "Courier New",monospace;color:var(--blk);padding:4px 0;text-align:center}
+.bookshelf .shelf div:nth-child(odd){height:110px;background:var(--sil)}
+.bookshelf .shelf div:nth-child(even){height:92px}
+.music .vinyl{width:90px;height:90px;border-radius:50%;margin:6px auto;border:1px solid var(--sil);
+  background:radial-gradient(circle,var(--blue) 0 14%,var(--blk) 15% 100%),repeating-radial-gradient(var(--blk) 0 3px,var(--dim) 3px 4px);
+  animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.guestbook iframe,.guestbook #comments{width:100%;border:1px solid var(--blue);min-height:300px;background:var(--blk)}
+
+#foot{text-align:center;margin:18px 0 30px;font:11px "Courier New",monospace;color:var(--blue)}
+.egg{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:var(--blk);border:2px double var(--hi);
+  color:var(--hi);padding:8px 16px;font:italic 15px Georgia,serif;z-index:20}
+
+@media(prefers-reduced-motion:reduce){.bat,.blinkie,.vinyl{animation:none}.bat{display:none}}
