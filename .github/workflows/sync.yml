@@ -1,7 +1,7 @@
 name: sync-and-deploy
 on:
-  schedule: [{ cron: "17 */3 * * *" }]   # every 3 hours
-  workflow_dispatch: {}                   # "Run workflow" button
+  schedule: [{ cron: "17 */3 * * *" }]
+  workflow_dispatch: {}
   push: { branches: [main] }
 permissions: { contents: write }
 jobs:
@@ -10,14 +10,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - run: node scripts/sync.mjs
+        with: { node-version: 22 }
+      - run: node sync.mjs
       - name: save feed.json to the repo
         run: |
           git config user.name "gobs-bot"; git config user.email "bot@users.noreply.github.com"
-          git add site/feed.json && (git commit -m "sync feeds" && git push) || echo "no changes"
-      - uses: bcomnes/deploy-to-neocities@v3   # check its page for the latest version
+          git add feed.json && (git commit -m "sync feeds" && git push) || echo "no changes"
+      - name: collect site files
+        run: |
+          mkdir dist
+          cp *.html style.css site.js feed.json manual.json dist/
+          cp -r music img dist/ 2>/dev/null || true
+      - uses: bcomnes/deploy-to-neocities@v3
         with:
           api_token: ${{ secrets.NEOCITIES_API_TOKEN }}
-          dist_dir: site
+          dist_dir: dist
           cleanup: false
