@@ -1,4 +1,14 @@
 {
-  "_help": "Add Serializd / Backloggery entries here by hand. Copy an entry, newest anywhere (the site sorts by date). platform: serializd | backloggery | anything.",
-  "entries": []
+  "entries": [
+    {
+      "platform": "backloggery",
+      "title": "am i nima",
+      "art": "",
+      "url": "https://backloggery.com/b1g5urf",
+      "date": "2026-12-18T12:00:00Z",
+      "rating": "",
+      "progress": "backlog · not started",
+      "text": "EVERYONE THANK SNADY FOR FINDING THIS FOR ME KISSKISSKISS"
+    }
+  ]
 }
