@@ -3,12 +3,21 @@
     {
       "platform": "backloggery",
       "title": "am i nima",
-      "art": "",
+      "art": "img/am-i-nima.jpg",
       "url": "https://backloggery.com/b1g5urf",
-      "date": "2026-12-18T12:00:00Z",
+      "date": "2026-12-18T09:00:00Z",
       "rating": "",
       "progress": "backlog · not started",
       "text": "EVERYONE THANK SNADY FOR FINDING THIS FOR ME KISSKISSKISS"
-    }
-  ]
-}
+    },
+ {
+      "platform": "serializd",
+      "title": "Scandal",
+      "art": "img/scandal.jpg",
+      "url": "https://www.serializd.com/user/b1g5urf",
+      "date": "2026-12-18T14:00:00Z",
+      "rating": "★★★",
+      "progress": "S02 E02–E05",
+      "text": ""
+    },
+    
