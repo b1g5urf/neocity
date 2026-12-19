@@ -1,10 +1,30 @@
 {
- "updated": "2026-12-19T09:48:44.118Z",
+ "updated": "2026-12-19T12:58:04.120Z",
  "status": {
   "anilist": "ok",
   "letterboxd": "ok"
  },
  "entries": [
+  {
+   "platform": "anilist",
+   "title": "Geu Angnyeoreul Josimhaseyo!",
+   "art": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx117540-RRDXqQJbhWTv.jpg",
+   "url": "https://anilist.co/manga/117540",
+   "date": "2026-12-19T12:50:55.000Z",
+   "rating": "",
+   "progress": "current · ch 57/144",
+   "text": ""
+  },
+  {
+   "platform": "anilist",
+   "title": "Heungmak Haegunjedogege Jipchakdanghaneun Haeyangdaesaengimnida",
+   "art": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx199985-0e2JLVmZrJDn.jpg",
+   "url": "https://anilist.co/manga/199985",
+   "date": "2026-12-19T09:58:24.000Z",
+   "rating": "",
+   "progress": "paused · ch 30",
+   "text": ""
+  },
   {
    "platform": "letterboxd",
    "title": "Train to Busan (2016)",
@@ -324,26 +344,6 @@
    "rating": "",
    "progress": "",
    "text": "𝗎𝗉 𝗍𝗈 𝖽𝖺𝗍𝖾 𝗐𝗂𝗍𝗁 𝖻𝗅𝖾𝖺𝖼𝗁 𝖺𝗋𝖾 𝗒'𝖺𝗅𝗅 𝗉𝗋𝗈𝗎𝖽 𝗈𝖿 𝗆𝖾"
-  },
-  {
-   "platform": "anilist",
-   "title": "BLEACH: Sennen Kessen-hen - Ketsubetsu-tan",
-   "art": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159322-Sp1GflRhE6Po.jpg",
-   "url": "https://anilist.co/anime/159322",
-   "date": "2026-09-27T13:12:47.000Z",
-   "rating": "9/10",
-   "progress": "completed · ep 13/13",
-   "text": ""
-  },
-  {
-   "platform": "anilist",
-   "title": "BLEACH: Sennen Kessen-hen - Soukoku-tan",
-   "art": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169755-Rqb7MjnzdTc6.jpg",
-   "url": "https://anilist.co/anime/169755",
-   "date": "2026-09-27T13:05:16.000Z",
-   "rating": "10/10",
-   "progress": "completed · ep 14/14",
-   "text": ""
   },
   {
    "platform": "anilist",
