@@ -1,10 +1,20 @@
 {
- "updated": "2026-12-20T03:52:43.413Z",
+ "updated": "2026-12-20T07:04:12.295Z",
  "status": {
   "anilist": "ok",
   "letterboxd": "ok"
  },
  "entries": [
+  {
+   "platform": "anilist",
+   "title": "Geunyeoga Gongjakjeoro Gaya Haetdeon Sajeong",
+   "art": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx104973-5KZSV2FK9BMt.jpg",
+   "url": "https://anilist.co/manga/104973",
+   "date": "2026-12-20T06:59:22.000Z",
+   "rating": "",
+   "progress": "current · ch 17/158",
+   "text": ""
+  },
   {
    "platform": "anilist",
    "title": "Geu Angnyeoreul Josimhaseyo!",
@@ -324,16 +334,6 @@
    "rating": "",
    "progress": "",
    "text": "𝗁𝗂 𝗀𝗎𝗒𝗌 𝗂 𝗀𝗈𝗍 𝖺𝗇 𝖺𝗇𝗍𝗂 𝖾𝗒𝖾𝖻𝗋𝗈𝗐 𝗉𝗂𝖾𝗋𝖼𝗂𝗇𝗀... 𝗂𝗍 𝗁𝗎𝗋𝗍 𝗌𝗈 𝗆𝗎𝖼𝗁 𝗅𝖾𝗌𝗌 𝗍𝗁𝖺𝗇 𝗂 𝗍𝗁𝗈𝗎𝗀𝗁𝗍 𝗂𝗍 𝗐𝗈𝗎𝗅𝖽?? 𝖼𝗎𝗓 𝗐𝗁𝗒 𝖽𝗂𝖽 𝗆𝗒 𝗇𝗈𝗌𝖾 𝗌𝗍𝗂𝗇𝗀 𝗆𝗈𝗋𝖾 𝖺𝖿𝗍𝖾𝗋 𝗂 𝗀𝗈𝗍 𝗍𝗁𝖺𝗍 𝗉𝗂𝖾𝗋𝖼𝖾𝖽."
-  },
-  {
-   "platform": "anilist",
-   "title": "Ajin",
-   "art": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21341-Pyc7SkMEuGsl.jpg",
-   "url": "https://anilist.co/anime/21341",
-   "date": "2026-09-28T16:18:27.000Z",
-   "rating": "6/10",
-   "progress": "completed · ep 13/13",
-   "text": ""
   },
   {
    "platform": "anilist",
